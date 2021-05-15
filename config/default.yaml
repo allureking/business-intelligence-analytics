@@ -1,0 +1,29 @@
+# Business Intelligence & Analytics — Default Configuration
+
+taxi:
+  data_path: "data/yellow_tripdata_2021-01.parquet"
+  zone_path: "data/taxi_zone_lookup.csv"
+  min_distance: 0.1          # miles
+  max_distance: 100.0
+  min_fare: 1.0              # USD
+  max_fare: 500.0
+  min_duration_sec: 60
+  max_duration_sec: 7200     # 2 hours
+  top_n_zones: 20
+  top_n_corridors: 10
+
+crypto:
+  ticker: "BTC-USD"
+  start_date: "2021-01-01"
+  end_date: "2021-07-31"
+  sentiment_noise_std: 0.15  # Noise for synthetic sentiment
+  rolling_window: 30         # days for rolling correlation
+  max_lag_days: 7            # max lag for cross-correlation
+
+visualization:
+  figure_dpi: 150
+  figure_width: 10
+  figure_height: 6
+  style: "seaborn-v0_8-darkgrid"
+  color_palette: "viridis"
+  output_dir: "figures"
